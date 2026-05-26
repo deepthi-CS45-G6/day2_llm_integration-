@@ -1,0 +1,24 @@
+# Streaming Outputs
+
+Streaming outputs mean displaying AI-generated responses gradually instead of waiting for the complete response.
+
+The response is shown token by token or line by line in real time.
+
+## Advantages
+- Faster user experience
+- Real-time interaction
+- Better chatbot performance
+- Reduces waiting time
+
+## Basic Flow
+
+User Prompt → API Request → Stream Response → Display Output Continuously
+
+## Applications
+- AI chatbots
+- Virtual assistants
+- Real-time AI systems
+- Interactive applications
+
+## Conclusion
+Streaming outputs improve responsiveness and make AI interactions feel faster and more natural.

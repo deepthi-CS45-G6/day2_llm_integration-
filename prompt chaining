@@ -1,0 +1,25 @@
+# Prompt Chaining
+
+Prompt chaining is a technique where multiple prompts are connected step by step to complete a complex task.
+
+The output of one prompt becomes the input for the next prompt.
+
+## Example Flow
+1. Generate summary  
+2. Extract keywords  
+3. Create final report
+
+## Advantages
+- Handles complex tasks efficiently
+- Improves response quality
+- Breaks large problems into smaller steps
+- Provides structured outputs
+
+## Applications
+- Report generation
+- AI workflows
+- Data analysis
+- Content creation
+
+## Conclusion
+Prompt chaining helps build intelligent workflows by combining multiple AI interactions in a structured manner.

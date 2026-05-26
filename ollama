@@ -1,0 +1,33 @@
+# Connecting Python Applications with OpenAI and Ollama APIs
+
+Python applications can integrate with LLMs using APIs to send prompts and receive AI-generated responses.
+
+## OpenAI API
+:contentReference[oaicite:0]{index=0} provides cloud-based AI models that can be accessed through APIs.
+
+Applications:
+- Chatbots
+- AI assistants
+- Content generation
+- Code generation
+
+Basic workflow:
+Python Application → OpenAI API → AI Response
+
+---
+
+## Ollama API
+:contentReference[oaicite:1]{index=1} allows running LLMs locally on a system.
+
+Advantages:
+- Local execution
+- Offline support
+- Better privacy
+
+Basic workflow:
+Python Application → Ollama API → Local Model Response
+
+---
+
+## Conclusion
+Integrating Python with OpenAI and Ollama APIs helps developers build intelligent AI-powered applications efficiently.
